@@ -2,6 +2,17 @@
 
 An Excel-based annual sales report for Vrinda Store — an Indian e-commerce business selling across platforms like Amazon, Flipkart, Ajio, and more.
 
+<img width="1922" height="654" alt="VRINDA_STORE_ANNUAL_REPORT_preview" src="https://github.com/user-attachments/assets/7b8eba10-644a-44c1-99d3-329e2884fcfa" />
+
+
+## The dashboard helps analyze:
+
+- Sales performance
+- Orders
+- Customer trends
+- Product categories
+- Monthly business trends
+
 ## What's in it
 
 - **Dashboard** — Full annual report visual summary
@@ -38,6 +49,22 @@ An Excel-based annual sales report for Vrinda Store — an Indian e-commerce bus
 - Maharashtra, Karnataka, and Uttar Pradesh are the top 3 states
 - 92% of orders were successfully delivered
 - Adult age group (25–45) accounts for the highest order share
+
+## What I Learned
+
+- How to clean and organize raw e-commerce data in Excel
+- Building pivot tables to summarize large datasets quickly
+- Creating an interactive dashboard with slicers and charts
+- How to read data and pull out useful business insights
+- Comparing categories like gender, age, and sales channels visually
+
+## Recommendations
+
+- Target **women aged 25–45** — they are the biggest buyers
+- Focus ads on **Amazon and Flipkart** — they bring 57% of orders
+- Run more campaigns in **Maharashtra, Karnataka, and UP** — top 3 states by revenue
+- Look into why orders are getting **cancelled or refunded** — reducing that can directly increase profit
+- Consider promotions during **March and the last quarter** — those months show higher sales
 
 ## How to use
 
